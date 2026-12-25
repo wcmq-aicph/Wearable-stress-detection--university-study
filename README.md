@@ -2,7 +2,7 @@
 
 Analysis code for: Aziz S, et al. Personality-Augmented Stress Detection from
 Wearable Data Using Explainable Machine Learning in University Students:
-A Prospective Feasibility Study With a Null Result. JMIR Formative Research.
+A Prospective Feasibility Study. JMIR Formative Research.
 (manuscript #106070, under review)
 
 ## Contents
